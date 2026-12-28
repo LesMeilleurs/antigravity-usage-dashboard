@@ -1,0 +1,21 @@
+{
+  "name": "usage-dashboard",
+  "displayName": "用量统计",
+  "version": "1.0.0",
+  "description": "Antigravity 本地用量统计面板：在左侧边栏和右侧辅助面板查看 Token 消耗、缓存命中率、各模型分布、工具调用与近期会话统计。",
+  "author": {
+    "name": "LesMeilleurs",
+    "url": "https://github.com/LesMeilleurs"
+  },
+  "homepage": "https://github.com/LesMeilleurs/antigravity-usage-dashboard",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LesMeilleurs/antigravity-usage-dashboard.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开用量统计面板查看今日 Token 消耗",
+    "统计最近 7 天各个模型的 Token 使用情况",
+    "查看缓存命中率和工具调用排行"
+  ]
+}

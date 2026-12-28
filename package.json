@@ -1,0 +1,37 @@
+{
+  "name": "antigravity-usage-dashboard",
+  "version": "1.0.0",
+  "description": "Antigravity MCP App plugin for visualizing local token usage, cache hit rates, model breakdown, tool calls, and recent conversations.",
+  "type": "module",
+  "license": "MIT",
+  "author": "LesMeilleurs",
+  "homepage": "https://github.com/LesMeilleurs/antigravity-usage-dashboard#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LesMeilleurs/antigravity-usage-dashboard.git"
+  },
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "mcp",
+    "mcp-app",
+    "usage-dashboard",
+    "token-tracker"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build:ui": "node ui/build.mjs",
+    "test": "node tests/smoke.mjs",
+    "start": "node server/index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
